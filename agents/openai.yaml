@@ -1,0 +1,4 @@
+interface:
+  display_name: "HM Doc Fetch"
+  short_description: "Fetch HarmonyOS docs via API and save local markdown"
+  default_prompt: "Fetch Huawei HarmonyOS docs by slug using documentPortal API, convert to markdown, and refresh migration refs locally first."
